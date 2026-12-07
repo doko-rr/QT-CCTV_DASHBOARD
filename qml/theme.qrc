@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/qt/qml/com/vms/sentinel/qml/theme">
+        <file alias="qmldir">theme/qmldir</file>
+        <file alias="VmsTheme.qml">theme/VmsTheme.qml</file>
+    </qresource>
+</RCC>

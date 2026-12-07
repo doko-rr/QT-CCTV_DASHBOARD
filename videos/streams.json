@@ -1,0 +1,14 @@
+{
+  "cameras": {
+    "area-gas": {
+      "use_rtsp": false,
+      "rtsp_main": "rtsp://admin:password@192.168.10.101:554/Streaming/Channels/101",
+      "rtsp_sub": "rtsp://admin:password@192.168.10.101:554/Streaming/Channels/102"
+    },
+    "area-gudang": {
+      "use_rtsp": false,
+      "rtsp_main": "rtsp://admin:password@192.168.10.102:554/Streaming/Channels/101",
+      "rtsp_sub": "rtsp://admin:password@192.168.10.102:554/Streaming/Channels/102"
+    }
+  }
+}
